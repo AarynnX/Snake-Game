@@ -1,0 +1,16 @@
+#include <cstdlib>
+#include <iostream>
+#include <utility>
+#include <vector>
+
+using namespace std;
+
+const int width = 20;
+const int height = 17;
+
+enum Direction { STOP, LEFT, RIGHT, UP, DOWN };
+
+int x, y, fruitX, fruitY, score;
+Direction dir;
+vector<pair<int, int>> body;
+...
